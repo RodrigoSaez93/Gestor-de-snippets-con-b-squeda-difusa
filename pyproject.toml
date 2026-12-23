@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "snip-cli"
+version = "0.1.0"
+description = "Gestor de snippets de comandos con búsqueda difusa interactiva"
+readme = "README.md"
+requires-python = ">=3.10"
+keywords = ["cli", "snippets", "fuzzy-search", "terminal"]
+classifiers = [
+  "Environment :: Console",
+  "Programming Language :: Python :: 3",
+  "Topic :: Utilities",
+]
+dependencies = []
+
+[project.scripts]
+snip = "snip.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
